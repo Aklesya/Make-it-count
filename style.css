@@ -1,0 +1,82 @@
+
+/* General page design */
+body {
+    background-color: #FFD896;
+    margin: 0;
+    padding: 15px;
+    font-family: Arial, sans-serif;
+}
+
+/* Main burgundy section */
+.intro {
+    background-color: #520000;
+    color: #FFD896;
+    border-radius: 50px;
+    padding: 30px;
+    min-height: 300px;
+}
+
+/* First heading */
+.intro h2 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+/* Main title */
+.intro h1 {
+    font-family: cursive;
+    font-size: 65px;
+    font-weight: normal;
+    margin: 10px 0 45px;
+}
+
+.intro h1 span {
+    font-weight: bold;
+}
+
+/* Account options */
+.options {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 45px;
+}
+
+/* Each option */
+.option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    font-size: 17px;
+}
+
+/* Icons */
+.icon {
+    color: #FFD896;
+    font-size: 30px;
+}
+
+/* Features heading */
+.features {
+    color: #520000;
+    font-family: Georgia, serif;
+    font-size: 22px;
+    margin-top: 15px;
+}
+
+/* Mobile screen adjustment */
+@media (max-width: 600px) {
+
+    .intro h1 {
+        font-size: 42px;
+    }
+
+    .options {
+        flex-direction: column;
+        gap: 10px;
+        align-items: flex-start;
+    }
+
+}
